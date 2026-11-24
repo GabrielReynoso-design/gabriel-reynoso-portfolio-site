@@ -51,7 +51,7 @@ marquee {
   border-bottom: 2px solid mediumaquamarine;
 }
 main {
-  padding-inline: clamp(5vw, 20vw, 50vw);
+  margin: 1rem 4rem 12rem;
   height: 100%;
   z-index: 0;
   overflow-y: scroll;
@@ -64,12 +64,13 @@ footer {
   font-family: "Tektur", sans-serif;
   font-size: 1rem;
   text-transform: uppercase;
-  z-index: 1;
+  z-index: 0;
 }
 nav ul,
 footer ul {
   border: 4px outset silver;
   display: flex;
+  gap: 0.5rem;
   list-style: none;
   padding: 0;
   margin: 0;
@@ -110,9 +111,6 @@ footer {
 img {
   width: 100%;
   height: auto;
-  /* preventing image theft in the browser */
-  pointer-events: none;
-  -webkit-user-drag: none;
 }
 #homebutton a {
   display: flex;
@@ -228,7 +226,7 @@ img {
 section {
   margin: 1rem 0 2rem;
   border: 4px outset silver;
-  padding: 1rem 1.5rem 3rem;
+  padding: 1rem 3rem 3rem;
   backdrop-filter: blur(16px);
 }
 /*font stuff*/
@@ -286,6 +284,7 @@ p {
   text-align-last: left;
   opacity: 90%;
   margin: 1rem 0;
+  padding-inline: auto;
 }
 strong {
   font-weight: bold;
@@ -384,7 +383,7 @@ iframe {
   aspect-ratio: 16 / 9;
 }
 @media (max-width: 600px) {
-  /* desktop-first mobile breakpoint */
+  /* mobile breakpoint */
   html {
     font-size: 12pt;
   }
@@ -397,31 +396,31 @@ iframe {
     margin: 1rem 0.5rem 2rem;
     padding: 0.5rem 1rem 2rem;
   }
-  nav,
-  footer {
-    font-size: 0.9rem;
-  }
   nav a,
   footer a {
-    padding: 0;
-    border-radius: 0;
+    border: none;
+    padding: 1rem;
     margin: 0.5rem;
-    box-shadow: none;
-    border: none;
-    white-space: nowrap;
-  }
-  nav ul,
-  footer ul {
-    border: none;
-  }
-  #logo {
-    display: none;
   }
   .projectlinks {
     grid-template-columns: auto;
   }
-  p {
-    text-justify: none;
-    text-align: start;
+}
+@media (min-width: 600px) {
+  /* portait tablets & large phones */
+  main {
+    margin-inline: 4rem;
+  }
+}
+@media (min-width: 992px) {
+  /* desktop breakpoint */
+  main {
+    margin-inline: 12rem;
+  }
+}
+@media (min-width: 1200px) {
+  /* extra-large screen sizes */
+  main {
+    margin-inline: 20vw;
   }
 }

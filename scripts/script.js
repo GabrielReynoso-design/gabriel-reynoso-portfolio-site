@@ -7,18 +7,15 @@ header.innerHTML =
     <nav> 
         <ul>
           <li id="homebutton">
-            <a href="/">
+            <a href="/index.html">
               <img
                 id="logo"
                 src="/images/svg/gabriel-reynoso-logo-inline-white.svg"
                 alt="gabriel logo"
-              />
+              />Work
             </a>
           </li>
           <li><a href="/about.html">About</a></li>
-          <li><a href="/index.html#graphic-design">Graphic Design</a></li>
-          <li><a href="/index.html#ux/ui">UX/UI</a></li>
-          <li><a href="/misc.html" class="hidden">Misc. Projects</a></li>
         </ul>
       </nav>
       <marquee>𓆄 we must build a garden world 𓂀</marquee>`;
@@ -62,7 +59,3 @@ videoBackground.insertAdjacentHTML(
       <source src="/images/videos/portfolio-background.mp4" type="video/mp4" />
     </video>`,
 );
-document.querySelectorAll("img").forEach((img) => {
-  //prevents mouse events on images
-  img.addEventListener("contextmenu", (event) => event.preventDefault());
-});
